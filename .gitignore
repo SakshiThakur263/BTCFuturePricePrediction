@@ -1,0 +1,45 @@
+﻿# ============================
+# Visual Studio / .NET ignores
+# ============================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# ============================
+# Data and Model files
+# ============================
+*.csv
+*.json
+*.vw
+*.cache
+*.model
+*.dat
+*.zip
+*.xlsx
+archive/
+Output/
+output/
+
+# ============================
+# Environment & Secrets
+# ============================
+appsettings.json
+appsettings.Development.json
+*.env
+secrets.json
+.env
+
+# ============================
+# OS & Misc
+# ============================
+Thumbs.db
+.DS_Store
